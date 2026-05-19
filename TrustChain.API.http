@@ -1,0 +1,6 @@
+@TrustChain.API_HostAddress = http://localhost:5224
+
+GET {{TrustChain.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
